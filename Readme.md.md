@@ -3,9 +3,11 @@
 [![Packagist](https://img.shields.io/badge/Pytorch-0.4.0-red.svg)]()
 [![Packagist](https://img.shields.io/badge/Python-3.5.2-blue.svg)]()
 
+![](https://github.com/SunnerLi/RelativiticGAN_Demo/blob/master/image/render_result/RaLSGAN_result_50_epoch.gif)
+
 Abstraction
 ---
-This repository simply demonstrates to generate the MNIST digit data with relativistic idea. Most important, we provides [the compatible version of loss script](https://github.com/SunnerLi/RelativiticGAN_Demo/blob/master/loss.py). You can just substitute with the relativistic version. However, the relativistic loss will not work until you revise the optimization part in your own code.     
+This repository simply demonstrates to generate the MNIST digit data with relativistic idea. Most important, we provides [the compatible version of loss script](https://github.com/SunnerLi/RelativiticGAN_Demo/blob/master/loss.py). You can just substitute with the relativistic version. However, the relativistic loss will not work until you revise the optimization part in your own code. At last, the above image shows the result of LSGAN which adopting relativistic trick.      
 
 Requirement
 ---
