@@ -28,7 +28,7 @@ $ python3 train.py --type SGAN --epoch 100 --det SGAN
 
 Result
 ---
-In this section, we shows the result of traditional GAN first (without relativistic idea). The mode collapse occurs and the loss curve is awkward at the end.    
+For our experiments, we train the each model for 50 epoch, recording the loss value and the render result. In this section, we shows the result of traditional GAN first (without relativistic idea). The mode collapse occurs and the loss curve is awkward at the end.    
 ![](https://github.com/SunnerLi/RelativisticGAN_Demo/blob/master/image/render_result/SGAN_result_50_epoch.gif)
 ![](https://github.com/SunnerLi/RelativisticGAN_Demo/blob/master/image/loss_curve/SGAN_loss_curve_50_epoch.png)
  
