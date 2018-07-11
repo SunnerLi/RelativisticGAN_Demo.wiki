@@ -3,7 +3,7 @@
 [![Packagist](https://img.shields.io/badge/Pytorch-0.4.0-red.svg)]()
 [![Packagist](https://img.shields.io/badge/Python-3.5.2-blue.svg)]()
 
-![](https://github.com/SunnerLi/RelativiticGAN_Demo/blob/master/image/render_result/RaLSGAN_result_50_epoch.gif)
+![](https://github.com/SunnerLi/RelativisticGAN_Demo/blob/master/image/render_result/RaLSGAN_result_50_epoch.gif)
 
 Abstraction
 ---
