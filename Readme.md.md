@@ -39,5 +39,4 @@ Next, we shows the result of GAN while using the relativistic idea. As you can s
 
 TODO
 ---
-- [ ] Add the training result for 100 epoch
-- [ ] Add the training loss curve
+- [ ] Provide the loss curve without taking log
