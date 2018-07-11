@@ -7,7 +7,7 @@
 
 Abstraction
 ---
-This repository simply demonstrates to generate the MNIST digit data with relativistic idea[1]. Most important, we provides [the compatible version of loss script](https://github.com/SunnerLi/RelativiticGAN_Demo/blob/master/loss.py). You can just substitute with the relativistic version. However, the relativistic loss will not work until you revise the optimization part in your own code. At last, the above image shows the result of LSGAN which adopting relativistic trick.      
+This repository simply demonstrates to generate the MNIST digit data with relativistic idea[1]. Furthermore, we modify [the original loss definition](https://github.com/junyanz/pytorch-CycleGAN-and-pix2pix/blob/master/models/networks.py) which is adopted in official CycleGAN, and provides [the compatible version of loss script](https://github.com/SunnerLi/RelativiticGAN_Demo/blob/master/loss.py). You can just substitute with the relativistic version. However, the relativistic loss will not work until you revise the optimization part in your own code. At last, the above image shows the result of LSGAN which adopting relativistic trick.      
 
 Requirement
 ---
