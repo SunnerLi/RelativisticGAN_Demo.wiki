@@ -1,6 +1,6 @@
 # RelativisticGAN Demo
 
-[![Packagist](https://img.shields.io/badge/Pytorch-0.4.1-red.svg)]()
+[![Packagist](https://img.shields.io/badge/Pytorch-0.4.0-red.svg)]()
 [![Packagist](https://img.shields.io/badge/Python-3.5.2-blue.svg)]()
 
 Abstraction
