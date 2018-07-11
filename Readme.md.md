@@ -30,7 +30,7 @@ Result
 ---
 In this section, we shows the result of traditional GAN first (without relativistic idea). The mode collapse occurs and the loss curve is awkward at the end.    
 ![](https://github.com/SunnerLi/RelativisticGAN_Demo/blob/master/image/render_result/SGAN_result_50_epoch.gif)
-![](https://github.com/SunnerLi/RelativisticGAN_Demo/blob/master/image/loss_curve/RaLSGAN_loss_curve_50_epoch.png)
+![](https://github.com/SunnerLi/RelativisticGAN_Demo/blob/master/image/loss_curve/SGAN_loss_curve_50_epoch.png)
  
 Next, we shows the result of GAN while using the relativistic idea. As you can see, the loss curve can converge normally. The same great converge phenomenon can be proved in LSGAN.    
 
