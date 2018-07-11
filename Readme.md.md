@@ -12,15 +12,17 @@ Requirement
 
 Usage
 ---
-We provides traditional GAN `SGAN`, GAN with relativistic idea `RGAN`, average version of RGAN `RaGAN` and relativistic version of LSGAN `RaLSGAN`. You can just type the command:
+We provides traditional GAN `SGAN`, GAN with relativistic idea `RSGAN`, average version of RSGAN `RaSGAN` and relativistic version of LSGAN `RaLSGAN`. You can just type the command:
 ```
 # Train the traditional GAN
 $ python3 train.py --type SGAN --epoch 100 --det SGAN
 
 # Train for whole type of relativistic version model:
-# python3 train.py --type SGAN --epoch 100 --det SGAN && python3 train.py --type RGAN --epoch 100 --det RGAN && python3 train.py --type RaGAN --epoch 100 --det RaGAN && python3 train.py --type RaLSGAN --epoch 100 --det RaLSGAN
+# python3 train.py --type SGAN --epoch 100 --det SGAN && python3 train.py --type RSGAN --epoch 100 --det RSGAN && python3 train.py --type RaSGAN --epoch 100 --det RaSGAN && python3 train.py --type RaLSGAN --epoch 100 --det RaLSGAN
 ```
 
 TODO
 ---
-- [ ] Add
+- [ ] Add the training result for 100 epoch
+- [ ] Add the training loss curve
+- [ ] provide hyper-link to loss script
