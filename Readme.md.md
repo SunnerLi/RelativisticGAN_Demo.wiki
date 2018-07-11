@@ -14,5 +14,13 @@ Usage
 ---
 We provides traditional GAN `SGAN`, GAN with relativistic idea `RGAN`, average version of RGAN `RaGAN` and relativistic version of LSGAN `RaLSGAN`. You can just type the command:
 ```
-$ python3 train.py
+# Train the traditional GAN
+$ python3 train.py --type SGAN --epoch 100 --det SGAN
+
+# Train for whole type of relativistic version model:
+# python3 train.py --type SGAN --epoch 100 --det SGAN && python3 train.py --type RGAN --epoch 100 --det RGAN && python3 train.py --type RaGAN --epoch 100 --det RaGAN && python3 train.py --type RaLSGAN --epoch 100 --det RaLSGAN
 ```
+
+TODO
+---
+[ ] Add
