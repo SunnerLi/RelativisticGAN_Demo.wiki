@@ -23,4 +23,4 @@ $ python3 train.py --type SGAN --epoch 100 --det SGAN
 
 TODO
 ---
-[ ] Add
+- [ ] Add
