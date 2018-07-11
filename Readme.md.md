@@ -7,7 +7,7 @@
 
 Abstraction
 ---
-This repository simply demonstrates to generate the MNIST digit data with relativistic idea. Most important, we provides [the compatible version of loss script](https://github.com/SunnerLi/RelativiticGAN_Demo/blob/master/loss.py). You can just substitute with the relativistic version. However, the relativistic loss will not work until you revise the optimization part in your own code. At last, the above image shows the result of LSGAN which adopting relativistic trick.      
+This repository simply demonstrates to generate the MNIST digit data with relativistic idea[1]. Most important, we provides [the compatible version of loss script](https://github.com/SunnerLi/RelativiticGAN_Demo/blob/master/loss.py). You can just substitute with the relativistic version. However, the relativistic loss will not work until you revise the optimization part in your own code. At last, the above image shows the result of LSGAN which adopting relativistic trick.      
 
 Requirement
 ---
@@ -40,3 +40,7 @@ Next, we shows the result of GAN while using the relativistic idea. As you can s
 TODO
 ---
 - [ ] Provide the loss curve without taking log
+
+Reference
+---
+[1]  Alexia Jolicoeur-Martineau, "The relativistic discriminator: a key element missing from standard GAN," arXiv: 1807.00734 [cs.LG], July 2018.
