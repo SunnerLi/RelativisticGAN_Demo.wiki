@@ -13,7 +13,7 @@ Requirement
 ---
 1. OpenCV
 2. Torchvision
-3. [Torchvision_sunner](https://github.com/SunnerLi/Torchvision_sunner)
+3. [Torchvision_sunner](https://github.com/SunnerLi/Torchvision_sunner)([Newest version](https://gitlab.com/SunnerLi/Torchvision_sunner))
 
 Usage
 ---
