@@ -28,4 +28,4 @@ TODO
 ---
 - [ ] Add the training result for 100 epoch
 - [ ] Add the training loss curve
-- [ ] provide hyper-link to loss script
+- [ ] Provide hyper-link to loss script
