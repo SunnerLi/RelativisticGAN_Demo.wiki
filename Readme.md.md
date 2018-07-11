@@ -24,6 +24,14 @@ $ python3 train.py --type SGAN --epoch 100 --det SGAN
 # python3 train.py --type SGAN --epoch 100 --det SGAN && python3 train.py --type RSGAN --epoch 100 --det RSGAN && python3 train.py --type RaSGAN --epoch 100 --det RaSGAN && python3 train.py --type RaLSGAN --epoch 100 --det RaLSGAN
 ```
 
+Result
+---
+In this section, we shows the result of traditional GAN first (without relativistic idea). The mode collapse occurs and the loss curve is awkward at the end.    
+![](https://github.com/SunnerLi/RelativiticGAN_Demo/blob/master/image/render_result/SGAN_result_50_epoch.gif)
+![](https://github.com/SunnerLi/RelativiticGAN_Demo/blob/master/image/loss_curve/RaLSGAN_loss_curve_50_epoch.png)
+ 
+The following shows the result of GAN and LSGAN while using the relativistic idea. As you can see, the loss curve can converge normally.
+
 TODO
 ---
 - [ ] Add the training result for 100 epoch
