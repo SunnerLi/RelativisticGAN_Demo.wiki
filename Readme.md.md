@@ -1,5 +1,8 @@
 # RelativisticGAN Demo
 
+[![Packagist](https://img.shields.io/badge/Pytorch-0.4.1-red.svg)]()
+[![Packagist](https://img.shields.io/badge/Python-3.5.2-blue.svg)]()
+
 Abstraction
 ---
 This repository simply demonstrates to generate the MNIST digit data with relativistic idea. Most important, we provides the compatible version of loss script. You can just substitute with the relativistic version. However, the relativistic loss will work until you revise the optimization part in your own code.     
